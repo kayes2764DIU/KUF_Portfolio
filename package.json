@@ -1,0 +1,11 @@
+{
+  "name": "kuf-portfolio",
+  "version": "1.0.0",
+  "description": "Professional portfolio for Kayes Uddin Fahim",
+  "scripts": {
+    "start": "serve . -l 3000"
+  },
+  "dependencies": {
+    "serve": "14.2.4"
+  }
+}
